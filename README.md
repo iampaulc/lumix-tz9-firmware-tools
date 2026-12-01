@@ -1,6 +1,6 @@
 # Panasonic Lumix DMC-TZ9 - Full Firmware Reverse Engineering, Decompilation & Modding Toolkit
 
-Complete reverse engineering and full **Ghidra MN103S C decompilation (9,429 functions / 389,383 lines of C)** for the **Panasonic Lumix DMC-TZ9** (v1.10, MN103S / AM33, uITRON RTOS), powered by our universal **[lumix-upd-toolkit](https://github.com/iampaulc/lumix-upd-toolkit)** (`lumix_fw_tool.mjs`).
+Complete reverse engineering and full **Ghidra MN103S C decompilation (9,429 functions / 389,383 lines of C)** for the **Panasonic Lumix DMC-TZ9** (v1.10, MN103S / AM33, uITRON RTOS), powered by our universal **[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)** (`lumix_fw_tool.mjs`).
 
 ## Highlights
 
@@ -18,7 +18,7 @@ Complete reverse engineering and full **Ghidra MN103S C decompilation (9,429 fun
 
 | Path | Description |
 | :--- | :--- |
-| `lumix_fw_tool.mjs` | Universal zero-dependency CLI ([lumix-upd-toolkit](https://github.com/iampaulc/lumix-upd-toolkit)) |
+| `lumix_fw_tool.mjs` | Universal zero-dependency CLI ([open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)) |
 | `decompiled/tz9_program_all.c` | Full Ghidra 12.2 C decompilation of `01_program.bin` (`@0x77900000`) |
 | `decompiled/functions_index.txt` | Address, size, and name index of all discovered functions |
 | `TZ9__V11.bin` | Official v1.10 firmware image |
